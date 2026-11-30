@@ -47,7 +47,8 @@ if __name__ == "__main__":
                     x = grp['fpu_spine_%s_stim_%d'%(dend_key, 17)]
                     ax.plot(grp['t'][:], x[:], label="stim %d spines" % (j+1))
            
-            ax.set_xlabel('Time (ms)')            
+            ax.set_xlabel('Time (ms)')
+            ax.legend()
             plt.tight_layout()
             figs[l].savefig("Spine_Ca_flux_%s_%s.png" %
                             (dend_key.replace("fpu_spine", ""),

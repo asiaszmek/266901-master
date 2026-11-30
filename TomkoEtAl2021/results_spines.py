@@ -44,6 +44,7 @@ if __name__ == "__main__":
                     ax.plot(grp['t'][:], x[:], label="stim %d spines" % (j+1))
                 ax.set_ylabel('Spine iCa (mA/cm2)')
             ax.set_xlabel('Time (ms)')
+            ax.legend()
             plt.tight_layout()
             figs[l].savefig("Spine_iCA_%s_%s.png" %
                             (dend_key.replace("ica_spine", ""),

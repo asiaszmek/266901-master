@@ -68,6 +68,7 @@ if __name__ == "__main__":
                     axes[l][i, j].set_yticks([])
             
         plt.tight_layout()
+        ax.legend()
         figs[l].savefig("Spine_iCA_%s_%s.png" %(dend_key.replace("ica_spine", ""),
                                                 FNAME.replace(".h5", "")), format='png',
                         bbox_inches='tight')

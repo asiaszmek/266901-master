@@ -46,8 +46,9 @@ if __name__ == "__main__":
                             label="stim %d spines" % (j+1))
                 ax.set_ylabel('ica_dend in segment (mA/cm2)')
             ax.set_xlabel('Time (ms)')
+            ax.legend()
             plt.tight_layout()
-            figs[l].savefig("Dend_ICa_%s_%s.png" %(dend_key.replace("ica_dend",
+            figs[l].savefig("Dend_ICa%s_%s.png" %(dend_key.replace("ica_dend",
                                                                     ""),
                                                    FNAME.replace(".h5","")),
                             format='png', bbox_inches='tight')

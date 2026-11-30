@@ -36,6 +36,7 @@ if __name__ == "__main__":
             ax[i].set_ylabel('V soma (mV)')
             ax[i].legend()
         ax[1].set_xlabel('Time (ms)')
+
         plt.tight_layout()
         fig.savefig("Vm_at_soma_%s.png" % fname.replace(".h5", ""),
                     format='png', bbox_inches='tight')

@@ -47,10 +47,11 @@ if __name__ == "__main__":
                             label="stim %d spines" % (j+1))
                     ax.set_ylabel('ica_dend in segment (mA/cm2)')
             ax.set_xlabel('Time (ms)')
+            ax.legend()
             plt.tight_layout()
-            figs[l].savefig("Dend_Vm_%s_%s.png" %(dend_key.replace("v_dend",
-                                                                    ""),
-                                                   FNAME.replace(".h5","")),
+            figs[l].savefig("Dend_Vm%s_%s.png" %(dend_key.replace("v_dend",
+                                                                  ""),
+                                                 FNAME.replace(".h5","")),
                             format='png', bbox_inches='tight')
 
    

@@ -1,77 +1,77 @@
 {
     "('CA1_PC_Tomko[0].radTprox2', 0.16666666666666666)": {
-        "EPSP_amp_soma": 1.1469377486137091,
-        "EPSP_amp_dendrite": 1.254830338978202,
+        "EPSP_amp_soma": 0.82878671882834,
+        "EPSP_amp_dendrite": 0.9053565987495489,
         "distance": 58.33333333333333
     },
     "('CA1_PC_Tomko[0].radTdist2', 0.35714285714285715)": {
-        "EPSP_amp_soma": 0.44326176377954596,
-        "EPSP_amp_dendrite": 1.6912824595680647,
+        "EPSP_amp_soma": 0.32024575003671885,
+        "EPSP_amp_dendrite": 1.2010540373410947,
         "distance": 335.7142857142857
     },
     "('CA1_PC_Tomko[0].radTdist2', 0.07142857142857142)": {
-        "EPSP_amp_soma": 0.504253831326082,
-        "EPSP_amp_dendrite": 1.6210782202145282,
+        "EPSP_amp_soma": 0.36393962477525577,
+        "EPSP_amp_dendrite": 1.150810147356431,
         "distance": 307.1428571428571
     },
     "('CA1_PC_Tomko[0].radTmed1', 0.16666666666666666)": {
-        "EPSP_amp_soma": 1.0536130495926699,
-        "EPSP_amp_dendrite": 1.2743148522565946,
+        "EPSP_amp_soma": 0.7620846078211656,
+        "EPSP_amp_dendrite": 0.9199380763567859,
         "distance": 108.33333333333333
     },
     "('CA1_PC_Tomko[0].radTmed2', 0.8333333333333334)": {
-        "EPSP_amp_soma": 0.8656854771675029,
-        "EPSP_amp_dendrite": 1.3786921128050267,
+        "EPSP_amp_soma": 0.627558278868463,
+        "EPSP_amp_dendrite": 0.9933888673422544,
         "distance": 191.66666666666669
     },
     "('CA1_PC_Tomko[0].radTmed2', 0.5)": {
-        "EPSP_amp_soma": 0.8953325848818139,
-        "EPSP_amp_dendrite": 1.3502595963639408,
+        "EPSP_amp_soma": 0.6499798174337315,
+        "EPSP_amp_dendrite": 0.9736514254027995,
         "distance": 175.0
     },
     "('CA1_PC_Tomko[0].radTdist1', 0.6428571428571429)": {
-        "EPSP_amp_soma": 0.626052655654405,
-        "EPSP_amp_dendrite": 1.5726342503980533,
+        "EPSP_amp_soma": 0.4532614746402004,
+        "EPSP_amp_dendrite": 1.1240754269790685,
         "distance": 264.2857142857143
     },
     "('CA1_PC_Tomko[0].radTdist2', 0.21428571428571427)": {
-        "EPSP_amp_soma": 0.4727835657823647,
-        "EPSP_amp_dendrite": 1.6600459700285342,
+        "EPSP_amp_soma": 0.34158811294044256,
+        "EPSP_amp_dendrite": 1.1787039159009467,
         "distance": 321.42857142857144
     },
     "('CA1_PC_Tomko[0].radTdist1', 0.9285714285714286)": {
-        "EPSP_amp_soma": 0.5387038303435929,
-        "EPSP_amp_dendrite": 1.5920905693999714,
+        "EPSP_amp_soma": 0.39040402285070286,
+        "EPSP_amp_dendrite": 1.1360681245219482,
         "distance": 292.8571428571429
     },
     "('CA1_PC_Tomko[0].radTprox2', 0.8333333333333334)": {
-        "EPSP_amp_soma": 1.0907639027215268,
-        "EPSP_amp_dendrite": 1.26529269933733,
+        "EPSP_amp_soma": 0.7883204736426137,
+        "EPSP_amp_dendrite": 0.9126438059272459,
         "distance": 91.66666666666667
     },
     "('CA1_PC_Tomko[0].radTdist1', 0.21428571428571427)": {
-        "EPSP_amp_soma": 0.7733242062859631,
-        "EPSP_amp_dendrite": 1.4812704506318184,
+        "EPSP_amp_soma": 0.5591501240648,
+        "EPSP_amp_dendrite": 1.0589421742621852,
         "distance": 221.42857142857144
     },
     "('CA1_PC_Tomko[0].radTmed2', 0.16666666666666666)": {
-        "EPSP_amp_soma": 0.9288759843846961,
-        "EPSP_amp_dendrite": 1.3232469462478917,
+        "EPSP_amp_soma": 0.6737336543589265,
+        "EPSP_amp_dendrite": 0.9545260813298455,
         "distance": 158.33333333333331
     },
     "('CA1_PC_Tomko[0].radTdist1', 0.5)": {
-        "EPSP_amp_soma": 0.6733120066983105,
-        "EPSP_amp_dendrite": 1.550738815611524,
+        "EPSP_amp_soma": 0.486514405784817,
+        "EPSP_amp_dendrite": 1.108407059022504,
         "distance": 250.0
     },
     "('CA1_PC_Tomko[0].radTprox2', 0.5)": {
-        "EPSP_amp_soma": 1.118291377216977,
-        "EPSP_amp_dendrite": 1.2590639558210484,
+        "EPSP_amp_soma": 0.8080624110800869,
+        "EPSP_amp_dendrite": 0.9085067155058084,
         "distance": 75.0
     },
     "('CA1_PC_Tomko[0].radTmed1', 0.5)": {
-        "EPSP_amp_soma": 1.0083104307412256,
-        "EPSP_amp_dendrite": 1.2879320125771443,
+        "EPSP_amp_soma": 0.7306194196312816,
+        "EPSP_amp_dendrite": 0.9295765564936573,
         "distance": 125.0
     }
 }

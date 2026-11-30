@@ -47,7 +47,7 @@ if __name__ == "__main__":
                             label=dend_key.replace("transmitter_1st_spine",""))
                     ax.set_title(protocol + ' - ' + spine_key)
                     max_y.append(max(ax.get_ylim()))
-            
+            ax.legend()
             plt.tight_layout()
             figs[l].savefig("Transmitter_release+%s_%s.png" %(dend_key.replace("transmitter_1st_spine",
                                                                                ""),

@@ -1,6 +1,6 @@
 {
     "threshold": {
-        "mean": "5.033953909526971 mV",
+        "mean": "1.2273789018446735 mV",
         "sd": "0.0 mV"
     },
     "proximal_threshold": {
@@ -8,31 +8,31 @@
         "sd": "nan mV"
     },
     "distal_threshold": {
-        "mean": "5.033953909526971 mV",
+        "mean": "1.2273789018446735 mV",
         "sd": "0.0 mV"
     },
     "peak_dV/dt_at_th": {
-        "mean": "16.17709212330918 V/s",
+        "mean": "1.71831058480386 V/s",
         "sd": "0.0 V/s"
     },
     "degree_of_nonlinearity_at_th": {
-        "mean": "211.18391902870215",
+        "mean": "143.35388601003484",
         "sd": "0.0"
     },
     "suprath_degree_of_nonlinearity": {
-        "mean": "172.75319663178473",
+        "mean": "110.69732665809069",
         "sd": "0.0"
     },
     "amplitude_at_th": {
-        "mean": "10.630901148237626 mV",
+        "mean": "1.7594953518616308 mV",
         "sd": "0.0 mV"
     },
     "time_to_peak_at_th": {
-        "mean": "155.7 ms",
+        "mean": "156.0 ms",
         "sd": "0.0 ms"
     },
     "asynch_degree_of_nonlin_at_th": {
-        "mean": "213.77588821434296",
+        "mean": "152.75840598045548",
         "sd": "0.0"
     },
     "num_of_locations": "1"

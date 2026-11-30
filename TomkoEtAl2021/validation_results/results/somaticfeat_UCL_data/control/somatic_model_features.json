@@ -1,94 +1,94 @@
 {
     "AHP1_depth_from_peak.Step0.8": {
-        "feature mean": 75.72686466315369,
+        "feature mean": 75.7490678194203,
         "feature sd": 0.0
     },
     "AHP1_depth_from_peak.Step1.0": {
-        "feature mean": 70.32331369931109,
+        "feature mean": 70.29609972861381,
         "feature sd": 0.0
     },
     "AHP2_depth_from_peak.Step0.8": {
-        "feature mean": 62.49753974219532,
+        "feature mean": 62.59829351604116,
         "feature sd": 0.0
     },
     "AHP2_depth_from_peak.Step1.0": {
-        "feature mean": 36.45722484845372,
+        "feature mean": 36.46732169747051,
         "feature sd": 0.0
     },
     "AHP_depth.Step0.8": {
-        "feature mean": 10.287260406667148,
-        "feature sd": 1.4230546966446234
+        "feature mean": 10.288212675954133,
+        "feature sd": 1.4232205126489141
     },
     "AHP_depth.Step1.0": {
-        "feature mean": 13.42842793151558,
-        "feature sd": 4.4771694171126875
+        "feature mean": 13.431824268950091,
+        "feature sd": 4.480109585241657
     },
     "AHP_depth_abs.Step0.8": {
-        "feature mean": -54.636842132167835,
-        "feature sd": 1.4230546966446234
+        "feature mean": -54.63578048457728,
+        "feature sd": 1.423220512648914
     },
     "AHP_depth_abs.Step1.0": {
-        "feature mean": -51.495674607319415,
-        "feature sd": 4.4771694171126875
+        "feature mean": -51.492168891581315,
+        "feature sd": 4.480109585241657
     },
     "AHP_depth_diff.Step0.8": {
-        "feature mean": -0.23232163722408508,
-        "feature sd": 0.3508739071053207
+        "feature mean": -0.23220259310493382,
+        "feature sd": 0.3509002163489481
     },
     "AHP_depth_diff.Step1.0": {
-        "feature mean": -0.867125125516012,
-        "feature sd": 3.491402374051198
+        "feature mean": -0.8678963295062564,
+        "feature sd": 3.494107610202149
     },
     "AHP_depth_from_peak.Step0.8": {
-        "feature mean": 75.03986888418699,
-        "feature sd": 3.9261894019782506
+        "feature mean": 74.93786141606537,
+        "feature sd": 3.893874522922105
     },
     "AHP_depth_from_peak.Step1.0": {
-        "feature mean": 61.97332395363564,
-        "feature sd": 12.238571065432197
+        "feature mean": 61.93906755292775,
+        "feature sd": 12.243637332316565
     },
     "AHP_time_from_peak.Step0.8": {
-        "feature mean": 6.399999999994757,
-        "feature sd": 0.20430156738036784
+        "feature mean": 6.43043478260343,
+        "feature sd": 0.21353094187330887
     },
     "AHP_time_from_peak.Step1.0": {
-        "feature mean": 5.5411764705835935,
-        "feature sd": 1.464103348781022
+        "feature mean": 5.549999999995357,
+        "feature sd": 1.503574173132908
     },
     "AP1_peak.Step0.8": {
-        "feature mean": 25.307865658086598,
+        "feature mean": 25.330714184384323,
         "feature sd": 0.0
     },
     "AP1_peak.Step1.0": {
-        "feature mean": 25.76276959679038,
+        "feature mean": 25.74952374507261,
         "feature sd": 0.0
     },
     "AP2_AP1_peak_diff.Step0.8": {
-        "feature mean": -13.971459634755897,
+        "feature mean": -13.891573137752944,
         "feature sd": 0.0
     },
     "AP2_AP1_peak_diff.Step1.0": {
-        "feature mean": -35.074529440130654,
+        "feature mean": -35.04612084370162,
         "feature sd": 0.0
     },
     "AP2_amp.Step0.8": {
-        "feature mean": 54.869543933854,
+        "feature mean": 55.18247017441183,
         "feature sd": 0.0
     },
     "AP2_amp.Step1.0": {
-        "feature mean": 30.173319582014745,
+        "feature mean": 30.076413075131132,
         "feature sd": 0.0
     },
     "AP2_begin_voltage.Step0.8": {
-        "feature mean": -43.533137910523294,
+        "feature mean": -43.743329127780456,
         "feature sd": 0.0
     },
     "AP2_begin_voltage.Step1.0": {
-        "feature mean": -39.48507942535502,
+        "feature mean": -39.37301017376014,
         "feature sd": 0.0
     },
     "AP2_begin_width.Step0.8": {
-        "feature mean": 1.8000000000004093,
+        "feature mean": 1.900000000000432,
         "feature sd": 0.0
     },
     "AP2_begin_width.Step1.0": {
@@ -96,164 +96,164 @@
         "feature sd": 0.0
     },
     "AP2_peak.Step0.8": {
-        "feature mean": 11.336406023330701,
+        "feature mean": 11.439141046631379,
         "feature sd": 0.0
     },
     "AP2_peak.Step1.0": {
-        "feature mean": -9.311759843340273,
+        "feature mean": -9.296597098629011,
         "feature sd": 0.0
     },
     "AP2_width.Step0.8": {
-        "feature mean": 0.8029682251522318,
+        "feature mean": 0.8024419873909983,
         "feature sd": 0.0
     },
     "AP2_width.Step1.0": {
-        "feature mean": 1.0317833863352137,
+        "feature mean": 1.0298937957717653,
         "feature sd": 0.0
     },
     "AP_amplitude.Step0.8": {
-        "feature mean": 65.95320896221146,
-        "feature sd": 3.609114931536973
+        "feature mean": 65.96690508078815,
+        "feature sd": 3.577324338894352
     },
     "AP_amplitude.Step1.0": {
-        "feature mean": 53.60481376521138,
-        "feature sd": 10.886799244139036
+        "feature mean": 53.436637694323025,
+        "feature sd": 10.848446547078348
     },
     "AP_amplitude_change.Step0.8": {
-        "feature mean": -0.07393755631709062,
-        "feature sd": 0.050676318038544395
+        "feature mean": -0.07429477498857841,
+        "feature sd": 0.05020013941868964
     },
     "AP_amplitude_change.Step1.0": {
-        "feature mean": -0.2596093159523923,
-        "feature sd": 0.15036867350685953
+        "feature mean": -0.261771584341987,
+        "feature sd": 0.1498715460469757
     },
     "AP_amplitude_from_voltagebase.Step0.8": {
-        "feature mean": 85.32712929085413,
-        "feature sd": 3.0177605413090163
+        "feature mean": 85.2260740920195,
+        "feature sd": 2.9999696601479546
     },
     "AP_amplitude_from_voltagebase.Step1.0": {
-        "feature mean": 75.40175188515121,
-        "feature sd": 9.481943631664977
+        "feature mean": 75.37089182187783,
+        "feature sd": 9.475065437108777
     },
     "AP_begin_voltage.Step0.8": {
-        "feature mean": -45.773129433195386,
-        "feature sd": 0.787586194961768
+        "feature mean": -45.89339838806804,
+        "feature sd": 0.8197727537556564
     },
     "AP_begin_voltage.Step1.0": {
-        "feature mean": -43.590349881030725,
-        "feature sd": 1.6806683498016
+        "feature mean": -43.453454944604665,
+        "feature sd": 1.6502700368905165
     },
     "AP_begin_width.Step0.8": {
-        "feature mean": 2.059090909089129,
-        "feature sd": 0.11143318792814841
+        "feature mean": 2.086363636361837,
+        "feature sd": 0.10993987838562289
     },
     "AP_begin_width.Step1.0": {
-        "feature mean": 1.966666666665009,
-        "feature sd": 0.10917505172498965
+        "feature mean": 1.951515151513504,
+        "feature sd": 0.10479767555004196
     },
     "AP_duration.Step0.8": {
-        "feature mean": 2.0681818181800353,
-        "feature sd": 0.06314747267899837
+        "feature mean": 2.072727272725491,
+        "feature sd": 0.05378254348253512
     },
     "AP_duration.Step1.0": {
-        "feature mean": 2.024242424240728,
-        "feature sd": 0.06045435558577411
+        "feature mean": 2.015151515149827,
+        "feature sd": 0.0557114433663949
     },
     "AP_duration_change.Step0.8": {
         "feature mean": -0.056277056278129144,
         "feature sd": 0.023907707829382473
     },
     "AP_duration_change.Step1.0": {
-        "feature mean": -0.08238636363737455,
-        "feature sd": 0.02393792549193958
+        "feature mean": -0.08664772727373335,
+        "feature sd": 0.02082795212868446
     },
     "AP_duration_half_width.Step0.8": {
-        "feature mean": 0.7136363636357508,
-        "feature sd": 0.0343174292511851
+        "feature mean": 0.7318181818175575,
+        "feature sd": 0.04657704893619815
     },
     "AP_duration_half_width.Step1.0": {
         "feature mean": 0.7575757575751306,
-        "feature sd": 0.07796775957742785
+        "feature sd": 0.07397912494389272
     },
     "AP_duration_half_width_change.Step0.8": {
-        "feature mean": 0.020408163264146052,
-        "feature sd": 0.04998958658735496
+        "feature mean": 0.04081632652942898,
+        "feature sd": 0.06453627877887315
     },
     "AP_duration_half_width_change.Step1.0": {
         "feature mean": -0.05859375000103029,
-        "feature sd": 0.09366858443967341
+        "feature sd": 0.08830198871449299
     },
     "AP_fall_rate.Step0.8": {
-        "feature mean": -46.093242005725564,
-        "feature sd": 1.0330799571153615
+        "feature mean": -46.10507409728037,
+        "feature sd": 1.3604564745525083
     },
     "AP_fall_rate.Step1.0": {
-        "feature mean": -42.19358945662179,
-        "feature sd": 5.801098764559376
+        "feature mean": -42.18246704097207,
+        "feature sd": 5.7966641091162225
     },
     "AP_fall_time.Step0.8": {
-        "feature mean": 1.443478260868381,
-        "feature sd": 0.07704367455043973
+        "feature mean": 1.4391304347814333,
+        "feature sd": 0.06419488287034016
     },
     "AP_fall_time.Step1.0": {
         "feature mean": 1.302941176469527,
         "feature sd": 0.08219522713208723
     },
     "AP_height.Step0.8": {
-        "feature mean": 20.403026752019148,
-        "feature sd": 3.0177605413090154
+        "feature mean": 20.30208093148811,
+        "feature sd": 2.9999696601479546
     },
     "AP_height.Step1.0": {
-        "feature mean": 10.477649346316237,
-        "feature sd": 9.48194363166498
+        "feature mean": 10.446898661346433,
+        "feature sd": 9.475065437108777
     },
     "AP_rise_rate.Step0.8": {
-        "feature mean": 106.45672621267845,
-        "feature sd": 9.76659575030884
+        "feature mean": 104.99243554369315,
+        "feature sd": 9.67328457668421
     },
     "AP_rise_rate.Step1.0": {
-        "feature mean": 76.44397242838792,
-        "feature sd": 20.62116745702592
+        "feature mean": 77.51898491852229,
+        "feature sd": 21.619362661673943
     },
     "AP_rise_rate_change.Step0.8": {
-        "feature mean": 0.2108400819145343,
-        "feature sd": 0.08745641300564813
+        "feature mean": 0.19266138136869126,
+        "feature sd": 0.08973156017116496
     },
     "AP_rise_rate_change.Step1.0": {
-        "feature mean": -0.1383990984636428,
-        "feature sd": 0.20997230257544322
+        "feature mean": -0.12592887056135768,
+        "feature sd": 0.22127948238344117
     },
     "AP_rise_time.Step0.8": {
-        "feature mean": 0.6227272727267426,
-        "feature sd": 0.0419070202604508
+        "feature mean": 0.6318181818176434,
+        "feature sd": 0.04657704893619058
     },
     "AP_rise_time.Step1.0": {
-        "feature mean": 0.724242424241831,
-        "feature sd": 0.09544251968507593
+        "feature mean": 0.7151515151509302,
+        "feature sd": 0.1018650685695984
     },
     "AP_width.Step0.8": {
-        "feature mean": 0.845454545453823,
-        "feature sd": 0.04979295977320258
+        "feature mean": 0.836363636362917,
+        "feature sd": 0.048104569292008466
     },
     "AP_width.Step1.0": {
-        "feature mean": 0.8060606060599246,
-        "feature sd": 0.05999693900966769
+        "feature mean": 0.8151515151508254,
+        "feature sd": 0.06090833709759452
     },
     "APlast_amp.Step0.8": {
-        "feature mean": 68.06471936642981,
+        "feature mean": 67.88102255957261,
         "feature sd": 0.0
     },
     "APlast_amp.Step1.0": {
-        "feature mean": 60.37399218053987,
+        "feature mean": 60.50214366291466,
         "feature sd": 0.0
     },
     "ISI_values.Step0.8": {
-        "feature mean": 17.661904761889208,
-        "feature sd": 1.9684357314913352
+        "feature mean": 17.666666666651107,
+        "feature sd": 1.9722680522251843
     },
     "ISI_values.Step1.0": {
-        "feature mean": 12.028124999989561,
-        "feature sd": 1.7880216677560963
+        "feature mean": 12.031249999989559,
+        "feature sd": 1.7906768098934747
     },
     "Spikecount.Step0.2": {
         "feature mean": 0.0,
@@ -296,27 +296,27 @@
         "feature sd": 0.0
     },
     "amp_drop_first_last.Step0.8": {
-        "feature mean": 3.8064858022625856,
+        "feature mean": 4.254219495695551,
         "feature sd": 0.0
     },
     "amp_drop_first_last.Step1.0": {
-        "feature mean": 9.833977273178341,
+        "feature mean": 9.621829102918863,
         "feature sd": 0.0
     },
     "amp_drop_first_second.Step0.8": {
-        "feature mean": 13.971459634755897,
+        "feature mean": 13.891573137752944,
         "feature sd": 0.0
     },
     "amp_drop_first_second.Step1.0": {
-        "feature mean": 35.074529440130654,
+        "feature mean": 35.04612084370162,
         "feature sd": 0.0
     },
     "amp_drop_second_last.Step0.8": {
-        "feature mean": -10.164973832493311,
+        "feature mean": -9.637353642057393,
         "feature sd": 0.0
     },
     "amp_drop_second_last.Step1.0": {
-        "feature mean": -25.240552166952313,
+        "feature mean": -25.42429174078276,
         "feature sd": 0.0
     },
     "doublet_ISI.Step0.8": {
@@ -328,23 +328,23 @@
         "feature sd": 0.0
     },
     "fast_AHP.Step0.8": {
-        "feature mean": 9.059656523385877,
-        "feature sd": 0.5510677318973556
+        "feature mean": 8.944169055251605,
+        "feature sd": 0.5781632132983774
     },
     "fast_AHP.Step1.0": {
-        "feature mean": 7.471261658896994,
-        "feature sd": 0.6223424811962885
+        "feature mean": 7.606576478805721,
+        "feature sd": 0.6473166865379001
     },
     "fast_AHP_change.Step0.8": {
-        "feature mean": 1.0256085259186993,
-        "feature sd": 0.10195931037537638
+        "feature mean": 1.0100130709007658,
+        "feature sd": 0.10648025799378931
     },
     "inv_fifth_ISI.Step0.2": {
         "feature mean": NaN,
         "feature sd": NaN
     },
     "inv_fifth_ISI.Step0.4": {
-        "feature mean": 14.005602240909097,
+        "feature mean": 14.025245441807987,
         "feature sd": 0.0
     },
     "inv_fifth_ISI.Step0.6": {
@@ -364,11 +364,11 @@
         "feature sd": NaN
     },
     "inv_first_ISI.Step0.4": {
-        "feature mean": 13.07189542484546,
+        "feature mean": 13.08900523561096,
         "feature sd": 0.0
     },
     "inv_first_ISI.Step0.6": {
-        "feature mean": 49.7512437810849,
+        "feature mean": 49.99999999999005,
         "feature sd": 0.0
     },
     "inv_first_ISI.Step0.8": {
@@ -384,11 +384,11 @@
         "feature sd": NaN
     },
     "inv_fourth_ISI.Step0.4": {
-        "feature mean": 14.204545454558373,
+        "feature mean": 14.184397163133468,
         "feature sd": 0.0
     },
     "inv_fourth_ISI.Step0.6": {
-        "feature mean": 32.467532467561995,
+        "feature mean": 32.362459546955,
         "feature sd": 0.0
     },
     "inv_fourth_ISI.Step0.8": {
@@ -404,7 +404,7 @@
         "feature sd": NaN
     },
     "inv_last_ISI.Step0.4": {
-        "feature mean": 14.005602240909097,
+        "feature mean": 14.025245441807987,
         "feature sd": 0.0
     },
     "inv_last_ISI.Step0.6": {
@@ -412,11 +412,11 @@
         "feature sd": 0.0
     },
     "inv_last_ISI.Step0.8": {
-        "feature mean": 52.63157894741629,
+        "feature mean": 52.35602094245599,
         "feature sd": 0.0
     },
     "inv_last_ISI.Step1.0": {
-        "feature mean": 74.62686567170967,
+        "feature mean": 74.07407407414145,
         "feature sd": 0.0
     },
     "inv_second_ISI.Step0.2": {
@@ -428,7 +428,7 @@
         "feature sd": 0.0
     },
     "inv_second_ISI.Step0.6": {
-        "feature mean": 37.59398496244021,
+        "feature mean": 37.45318352063332,
         "feature sd": 0.0
     },
     "inv_second_ISI.Step0.8": {
@@ -480,103 +480,103 @@
         "feature sd": 0.0
     },
     "irregularity_index.Step0.8": {
-        "feature mean": 0.3749999999991246,
+        "feature mean": 0.36999999999912914,
         "feature sd": 0.0
     },
     "irregularity_index.Step1.0": {
-        "feature mean": 0.17741935483825128,
+        "feature mean": 0.19354838709630112,
         "feature sd": 0.0
     },
     "max_amp_difference.Step0.8": {
-        "feature mean": 13.971459634755897,
+        "feature mean": 13.891573137752944,
         "feature sd": 0.0
     },
     "max_amp_difference.Step1.0": {
-        "feature mean": 35.074529440130654,
+        "feature mean": 35.04612084370162,
         "feature sd": 0.0
     },
     "maximum_voltage.Step0.2": {
-        "feature mean": -58.95519797272746,
+        "feature mean": -58.95528955505206,
         "feature sd": 0.0
     },
     "maximum_voltage.Step0.4": {
-        "feature mean": 26.09872309469924,
+        "feature mean": 26.472180930777927,
         "feature sd": 0.0
     },
     "maximum_voltage.Step0.6": {
-        "feature mean": 26.39919027454481,
+        "feature mean": 26.352060894946394,
         "feature sd": 0.0
     },
     "maximum_voltage.Step0.8": {
-        "feature mean": 25.307865658086598,
+        "feature mean": 25.330714184384323,
         "feature sd": 0.0
     },
     "maximum_voltage.Step1.0": {
-        "feature mean": 25.76276959679038,
+        "feature mean": 25.74952374507261,
         "feature sd": 0.0
     },
     "maximum_voltage_from_voltagebase.Step0.2": {
-        "feature mean": 5.9689045661075255,
+        "feature mean": 5.968703605479348,
         "feature sd": 0.0
     },
     "maximum_voltage_from_voltagebase.Step0.4": {
-        "feature mean": 91.02282563353423,
+        "feature mean": 91.39617409130933,
         "feature sd": 0.0
     },
     "maximum_voltage_from_voltagebase.Step0.6": {
-        "feature mean": 91.3232928133798,
+        "feature mean": 91.2760540554778,
         "feature sd": 0.0
     },
     "maximum_voltage_from_voltagebase.Step0.8": {
-        "feature mean": 90.23196819692158,
+        "feature mean": 90.25470734491573,
         "feature sd": 0.0
     },
     "maximum_voltage_from_voltagebase.Step1.0": {
-        "feature mean": 90.68687213562536,
+        "feature mean": 90.67351690560402,
         "feature sd": 0.0
     },
     "mean_frequency.Step0.8": {
-        "feature mean": 59.67825635705713,
+        "feature mean": 59.66277561610848,
         "feature sd": 0.0
     },
     "mean_frequency.Step1.0": {
-        "feature mean": 86.14137319486927,
+        "feature mean": 86.11955420469835,
         "feature sd": 0.0
     },
     "min_AHP_values.Step0.8": {
-        "feature mean": -54.636842132167835,
-        "feature sd": 1.4230546966446234
+        "feature mean": -54.63578048457728,
+        "feature sd": 1.423220512648914
     },
     "min_AHP_values.Step1.0": {
-        "feature mean": -51.495674607319415,
-        "feature sd": 4.4771694171126875
+        "feature mean": -51.492168891581315,
+        "feature sd": 4.480109585241657
     },
     "min_voltage_between_spikes.Step0.8": {
-        "feature mean": -54.5962406370847,
-        "feature sd": 1.4419496872426563
+        "feature mean": -54.595279111906045,
+        "feature sd": 1.4421855206927792
     },
     "min_voltage_between_spikes.Step1.0": {
-        "feature mean": -50.83870495164579,
-        "feature sd": 2.4449460643118646
+        "feature mean": -50.83474507443991,
+        "feature sd": 2.446344012575329
     },
     "minimum_voltage.Step-0.2": {
-        "feature mean": -71.07624054493225,
+        "feature mean": -71.07557353412004,
         "feature sd": 0.0
     },
     "minimum_voltage.Step-0.4": {
-        "feature mean": -77.89079670953173,
+        "feature mean": -77.89233403692523,
         "feature sd": 0.0
     },
     "minimum_voltage.Step-0.6": {
-        "feature mean": -85.36087219997503,
+        "feature mean": -85.3615103503077,
         "feature sd": 0.0
     },
     "minimum_voltage.Step-0.8": {
-        "feature mean": -93.27779535475139,
+        "feature mean": -93.27793239916728,
         "feature sd": 0.0
     },
     "minimum_voltage.Step-1.0": {
-        "feature mean": -101.43796431762453,
+        "feature mean": -101.43026620080592,
         "feature sd": 0.0
     },
     "number_initial_spikes.Step0.2": {
@@ -600,167 +600,167 @@
         "feature sd": 0.0
     },
     "peak_voltage.Step0.8": {
-        "feature mean": 20.403026752019148,
-        "feature sd": 3.0177605413090154
+        "feature mean": 20.30208093148811,
+        "feature sd": 2.9999696601479546
     },
     "peak_voltage.Step1.0": {
-        "feature mean": 10.477649346316237,
-        "feature sd": 9.48194363166498
+        "feature mean": 10.446898661346433,
+        "feature sd": 9.475065437108777
     },
     "sag_amplitude.Step-0.2": {
-        "feature mean": 1.23767655635136,
+        "feature mean": 1.236800472996137,
         "feature sd": 0.0
     },
     "sag_amplitude.Step-0.4": {
-        "feature mean": 2.777933662888813,
+        "feature mean": 2.779407255128575,
         "feature sd": 0.0
     },
     "sag_amplitude.Step-0.6": {
-        "feature mean": 4.700428408969401,
+        "feature mean": 4.700512796290383,
         "feature sd": 0.0
     },
     "sag_amplitude.Step-0.8": {
-        "feature mean": 6.87016313706593,
+        "feature mean": 6.869464661554289,
         "feature sd": 0.0
     },
     "sag_amplitude.Step-1.0": {
-        "feature mean": 9.035551291556814,
+        "feature mean": 9.02775778068343,
         "feature sd": 0.0
     },
     "sag_ratio1.Step-0.2": {
-        "feature mean": 0.20117828226946854,
+        "feature mean": 0.2010541028296162,
         "feature sd": 0.0
     },
     "sag_ratio1.Step-0.4": {
-        "feature mean": 0.21423607484833168,
+        "feature mean": 0.2143225013608263,
         "feature sd": 0.0
     },
     "sag_ratio1.Step-0.6": {
-        "feature mean": 0.22999859992096186,
+        "feature mean": 0.22999431646431978,
         "feature sd": 0.0
     },
     "sag_ratio1.Step-0.8": {
-        "feature mean": 0.2423022349035731,
+        "feature mean": 0.24227549490526396,
         "feature sd": 0.0
     },
     "sag_ratio1.Step-1.0": {
-        "feature mean": 0.24745537314832733,
+        "feature mean": 0.24729332875815105,
         "feature sd": 0.0
     },
     "sag_ratio2.Step-0.2": {
-        "feature mean": 0.7988217177305315,
+        "feature mean": 0.7989458971703838,
         "feature sd": 0.0
     },
     "sag_ratio2.Step-0.4": {
-        "feature mean": 0.7857639251516683,
+        "feature mean": 0.7856774986391737,
         "feature sd": 0.0
     },
     "sag_ratio2.Step-0.6": {
-        "feature mean": 0.7700014000790382,
+        "feature mean": 0.7700056835356802,
         "feature sd": 0.0
     },
     "sag_ratio2.Step-0.8": {
-        "feature mean": 0.7576977650964268,
+        "feature mean": 0.7577245050947361,
         "feature sd": 0.0
     },
     "sag_ratio2.Step-1.0": {
-        "feature mean": 0.7525446268516727,
+        "feature mean": 0.752706671241849,
         "feature sd": 0.0
     },
     "spike_half_width.Step0.8": {
-        "feature mean": 0.7964443741167954,
-        "feature sd": 0.004235532485663038
+        "feature mean": 0.7971737162492798,
+        "feature sd": 0.00448998453538747
     },
     "spike_half_width.Step1.0": {
-        "feature mean": 0.8407608420112128,
-        "feature sd": 0.08918661831339703
+        "feature mean": 0.8406506366008745,
+        "feature sd": 0.08889024990448668
     },
     "spike_width2.Step0.8": {
-        "feature mean": 0.6145186526913965,
-        "feature sd": 0.031017945280848745
+        "feature mean": 0.6209542625139451,
+        "feature sd": 0.029929495899432453
     },
     "spike_width2.Step1.0": {
-        "feature mean": 0.6400798603666785,
-        "feature sd": 0.05549731422847403
+        "feature mean": 0.6417676575472204,
+        "feature sd": 0.053498889652630284
     },
     "steady_state_hyper.Step-0.2": {
-        "feature mean": -69.83853450821924,
+        "feature mean": -69.83875219459769,
         "feature sd": 0.0
     },
     "steady_state_hyper.Step-0.4": {
-        "feature mean": -75.11263497777865,
+        "feature mean": -75.11302862469533,
         "feature sd": 0.0
     },
     "steady_state_hyper.Step-0.6": {
-        "feature mean": -80.66066022364888,
+        "feature mean": -80.66062049739155,
         "feature sd": 0.0
     },
     "steady_state_hyper.Step-0.8": {
-        "feature mean": -86.40737431637017,
+        "feature mean": -86.40783290676417,
         "feature sd": 0.0
     },
     "steady_state_hyper.Step-1.0": {
-        "feature mean": -92.40169121385841,
+        "feature mean": -92.40262753677841,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step-0.2": {
-        "feature mean": -64.64377867116382,
+        "feature mean": -64.64334740013994,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step-0.4": {
-        "feature mean": -64.36601923221689,
+        "feature mean": -64.36450129934593,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step-0.6": {
-        "feature mean": -64.09253891881978,
+        "feature mean": -64.09318554971678,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step-0.8": {
-        "feature mean": -63.83103620972066,
+        "feature mean": -63.83172616872345,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step-1.0": {
-        "feature mean": -63.57251858001309,
+        "feature mean": -63.57545006270703,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step0.2": {
-        "feature mean": -65.2125045467741,
+        "feature mean": -65.21039177561256,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step0.4": {
-        "feature mean": -65.56781085309372,
+        "feature mean": -65.56685779362779,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step0.6": {
-        "feature mean": -65.91133729064724,
+        "feature mean": -65.91157959587044,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step0.8": {
-        "feature mean": -66.41418290711428,
+        "feature mean": -66.4177494732141,
         "feature sd": 0.0
     },
     "steady_state_voltage.Step1.0": {
-        "feature mean": -66.9262896245266,
+        "feature mean": -66.92900081455053,
         "feature sd": 0.0
     },
     "steady_state_voltage_stimend.Step-0.2": {
-        "feature mean": -69.83856398858089,
+        "feature mean": -69.8387730611239,
         "feature sd": 0.0
     },
     "steady_state_voltage_stimend.Step-0.4": {
-        "feature mean": -75.11286304664291,
+        "feature mean": -75.11292678179666,
         "feature sd": 0.0
     },
     "steady_state_voltage_stimend.Step-0.6": {
-        "feature mean": -80.66044379100563,
+        "feature mean": -80.66099755401731,
         "feature sd": 0.0
     },
     "steady_state_voltage_stimend.Step-0.8": {
-        "feature mean": -86.40763221768546,
+        "feature mean": -86.408467737613,
         "feature sd": 0.0
     },
     "steady_state_voltage_stimend.Step-1.0": {
-        "feature mean": -92.40241302606772,
+        "feature mean": -92.40250842012249,
         "feature sd": 0.0
     },
     "time_to_first_spike.Step0.8": {
@@ -772,11 +772,11 @@
         "feature sd": 0.0
     },
     "time_to_last_spike.Step0.8": {
-        "feature mean": 385.3999999998355,
+        "feature mean": 385.4999999998354,
         "feature sd": 0.0
     },
     "time_to_last_spike.Step1.0": {
-        "feature mean": 394.699999999827,
+        "feature mean": 394.7999999998269,
         "feature sd": 0.0
     },
     "time_to_second_spike.Step0.8": {
@@ -788,143 +788,143 @@
         "feature sd": 0.0
     },
     "voltage_after_stim.Step-0.2": {
-        "feature mean": -64.73157481443909,
+        "feature mean": -64.73070463953404,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step-0.4": {
-        "feature mean": -64.56008391707674,
+        "feature mean": -64.55735393753673,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step-0.6": {
-        "feature mean": -64.40987085531587,
+        "feature mean": -64.40968868289713,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step-0.8": {
-        "feature mean": -64.28552287339379,
+        "feature mean": -64.28665044709818,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step-1.0": {
-        "feature mean": -64.18924266010009,
+        "feature mean": -64.19332647898145,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step0.2": {
-        "feature mean": -65.13878700696995,
+        "feature mean": -65.13572911346405,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step0.4": {
-        "feature mean": -65.32154789421944,
+        "feature mean": -65.32224870186757,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step0.6": {
-        "feature mean": -65.5544014917339,
+        "feature mean": -65.5527013249903,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step0.8": {
-        "feature mean": -65.8180099654767,
+        "feature mean": -65.82291760026848,
         "feature sd": 0.0
     },
     "voltage_after_stim.Step1.0": {
-        "feature mean": -66.12471859944024,
+        "feature mean": -66.12617657586772,
         "feature sd": 0.0
     },
     "voltage_base.Step-0.2": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step-0.4": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step-0.6": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step-0.8": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step-1.0": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step0.2": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step0.4": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step0.6": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step0.8": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_base.Step1.0": {
-        "feature mean": -64.92410253883499,
+        "feature mean": -64.92399316053141,
         "feature sd": 0.0
     },
     "voltage_deflection.Step-0.2": {
-        "feature mean": -4.915356708994722,
+        "feature mean": -4.915658149320009,
         "feature sd": 0.0
     },
     "voltage_deflection.Step-0.4": {
-        "feature mean": -10.189486157459442,
+        "feature mean": -10.189551402190162,
         "feature sd": 0.0
     },
     "voltage_deflection.Step-0.6": {
-        "feature mean": -15.737126022385311,
+        "feature mean": -15.73735068586626,
         "feature sd": 0.0
     },
     "voltage_deflection.Step-0.8": {
-        "feature mean": -21.484346163037472,
+        "feature mean": -21.48471828442254,
         "feature sd": 0.0
     },
     "voltage_deflection.Step-1.0": {
-        "feature mean": -27.47868129833006,
+        "feature mean": -27.4795135774434,
         "feature sd": 0.0
     },
     "voltage_deflection_begin.Step-0.2": {
-        "feature mean": -5.557038264612345,
+        "feature mean": -5.5572999632573215,
         "feature sd": 0.0
     },
     "voltage_deflection_begin.Step-0.4": {
-        "feature mean": -11.540524004960574,
+        "feature mean": -11.540634839322607,
         "feature sd": 0.0
     },
     "voltage_deflection_begin.Step-0.6": {
-        "feature mean": -17.84766946641186,
+        "feature mean": -17.848488038008583,
         "feature sd": 0.0
     },
     "voltage_deflection_begin.Step-0.8": {
-        "feature mean": -24.33456189164842,
+        "feature mean": -24.335201398896302,
         "feature sd": 0.0
     },
     "voltage_deflection_begin.Step-1.0": {
-        "feature mean": -30.958802017696883,
+        "feature mean": -30.958021864514023,
         "feature sd": 0.0
     },
     "voltage_deflection_vb_ssse.Step-0.2": {
-        "feature mean": -4.9144614497459,
+        "feature mean": -4.914779900592492,
         "feature sd": 0.0
     },
     "voltage_deflection_vb_ssse.Step-0.4": {
-        "feature mean": -10.188760507807928,
+        "feature mean": -10.18893362126525,
         "feature sd": 0.0
     },
     "voltage_deflection_vb_ssse.Step-0.6": {
-        "feature mean": -15.736341252170646,
+        "feature mean": -15.737004393485904,
         "feature sd": 0.0
     },
     "voltage_deflection_vb_ssse.Step-0.8": {
-        "feature mean": -21.483529678850473,
+        "feature mean": -21.484474577081585,
         "feature sd": 0.0
     },
     "voltage_deflection_vb_ssse.Step-1.0": {
-        "feature mean": -27.478310487232733,
+        "feature mean": -27.478515259591077,
         "feature sd": 0.0
     }
 }
