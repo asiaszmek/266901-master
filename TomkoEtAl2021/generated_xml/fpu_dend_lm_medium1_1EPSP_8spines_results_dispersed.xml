@@ -1,5 +1,5 @@
 <StimulationSet>
-  <InjectionStim specieID="Ca" injectionSite="dend01:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend01:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -27,7 +27,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend02:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend02:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -55,7 +55,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend03:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend03:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -83,7 +83,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend04:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend04:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -111,7 +111,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend05:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend05:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -139,7 +139,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend06:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend06:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -167,7 +167,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend07:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend07:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -195,7 +195,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend08:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend08:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -223,7 +223,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend09:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend09:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -251,7 +251,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend10:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend10:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -279,7 +279,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend11:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend11:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -307,7 +307,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend12:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend12:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -335,7 +335,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend13:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend13:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -363,7 +363,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend14:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend14:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -391,7 +391,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend15:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend15:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -419,7 +419,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend16:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend16:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -447,7 +447,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend17:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend17:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -475,7 +475,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend18:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend18:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -503,7 +503,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend19:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend19:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -531,7 +531,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend20:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend20:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -559,7 +559,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend21:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend21:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -587,7 +587,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend22:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend22:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -615,7 +615,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend23:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend23:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -643,7 +643,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend24:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend24:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -671,7 +671,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend25:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend25:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -699,7 +699,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend26:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend26:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -727,7 +727,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend27:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend27:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -755,7 +755,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend28:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend28:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -783,7 +783,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend29:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend29:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -811,7 +811,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend30:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend30:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -839,7 +839,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend31:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend31:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -867,7 +867,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend32:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend32:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -895,7 +895,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend33:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend33:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -923,7 +923,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend34:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend34:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -951,7 +951,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend35:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend35:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -979,7 +979,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend36:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend36:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1007,7 +1007,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend37:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend37:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1035,7 +1035,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend38:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend38:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1063,7 +1063,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend39:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend39:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1091,7 +1091,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend40:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend40:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1119,7 +1119,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend41:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend41:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1147,7 +1147,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend42:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend42:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1175,7 +1175,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend43:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend43:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1203,7 +1203,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend44:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend44:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1231,7 +1231,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend45:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend45:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1259,7 +1259,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend46:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend46:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1287,7 +1287,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend47:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend47:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1315,7 +1315,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend48:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend48:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1343,7 +1343,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend49:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend49:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1371,7 +1371,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend50:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend50:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1399,7 +1399,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="dend51:submembrane">
+  <InjectionStim specieID="CaCbuf" injectionSite="dend51:submembrane">
     <rates>3002.00 2
 3003.00 5
 3004.00 9
@@ -1427,7 +1427,7 @@
 3034.00 0
 </rates>
   </InjectionStim>
-  <InjectionStim specieID="Ca" injectionSite="sa1[0].pointA">
+  <InjectionStim specieID="CaCbuf" injectionSite="sa1[0].pointA">
     <rates>3001.00 23
 3002.00 54
 3003.00 82

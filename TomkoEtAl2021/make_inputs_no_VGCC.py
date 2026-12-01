@@ -30,7 +30,7 @@ def make_xml_file(inj_text, sites_list=sites_list):
     my_rxn_file = etree.Element("StimulationSet")
     for site in sites_list:
         inj_site = etree.SubElement(my_rxn_file, "InjectionStim")
-        inj_site.set("specieID", "Ca")
+        inj_site.set("specieID", "CaCbuf")
         inj_site.set("injectionSite", site)
         rates = etree.SubElement(inj_site, "rates")
         rates.text = inj_text
@@ -94,7 +94,7 @@ if __name__ == "__main__":
                 
                 my_root = etree.Element("StimulationSet")
                 inj_site = etree.SubElement(my_root, "InjectionStim")
-                inj_site.set("specieID", "Ca")
+                inj_site.set("specieID", "CaCbuf")
                 inj_site.set("injectionSite", stim_spine)
                 rates = etree.SubElement(inj_site, "rates")
                 rates.text = inj_spine
