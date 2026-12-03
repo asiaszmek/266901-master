@@ -22,8 +22,8 @@ if __name__ == "__main__":
         spine_keys = sorted(f[protocols[0]].keys(), key=lambda s:
                             int(s.replace('spines', '')))
 
-        fig, ax = plt.subplots(len(protocols), 1,
-                                 figsize=(5, 4*len(protocols)))
+        fig, ax = plt.subplots(1, len(protocols),
+                               figsize=(4*len(protocols), 5))
 
         for i, protocol in enumerate(protocols):
 

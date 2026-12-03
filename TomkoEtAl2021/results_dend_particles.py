@@ -27,8 +27,8 @@ if __name__ == "__main__":
         figs, axes = [], []
 
         for dend in dend_keys:
-            fig, ax = plt.subplots(len(protocols), 1,
-                                   figsize=(5, 4 * len(protocols)))
+            fig, ax = plt.subplots(1, len(protocols),
+                                   figsize=(4 * len(protocols), 5))
             figs.append(fig)
             axes.append(ax)
 
@@ -40,8 +40,8 @@ if __name__ == "__main__":
                 ax.set_title(protocol)
                 for j, spine_key in enumerate(spine_keys):
                     grp = f[protocol][spine_key]
-                    ax.plot(grp['t'][:], grp[dend_key][:],
-                            label="Stim spines %d" %(j+1))
+                    ax.plot(grp['t'][1:], grp[dend_key][1:],
+                            label=spine_key)
             ax.legend()
             plt.tight_layout()
             figs[l].savefig("Dend_Ca_flux%s_%s.png"%(dend_key.replace("fpu_dend",

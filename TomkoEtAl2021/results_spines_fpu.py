@@ -30,8 +30,8 @@ if __name__ == "__main__":
         figs, axes = [], []
 
         for dend in dend_keys:
-            fig, ax = plt.subplots(len(protocols), 1,
-                                   figsize=(5, 4 * len(protocols)))
+            fig, ax = plt.subplots(1, len(protocols),
+                                   figsize=(4 * len(protocols), 5))
             figs.append(fig)
             axes.append(ax)
 
@@ -45,7 +45,7 @@ if __name__ == "__main__":
                 for j, spine_key in enumerate(spine_keys):
                     grp = f[protocol][spine_key]
                     x = grp['fpu_spine_%s_stim_%d'%(dend_key, 17)]
-                    ax.plot(grp['t'][:], x[:], label="stim %d spines" % (j+1))
+                    ax.plot(grp['t'][1:], x[1:], label=spine_key)
            
             ax.set_xlabel('Time (ms)')
             ax.legend()

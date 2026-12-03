@@ -44,7 +44,7 @@ if __name__ == "__main__":
                     grp = f[protocol][spine_key]
 
                     ax.plot(grp['t'][:], grp[dend_key][:],
-                            label=dend_key.replace("transmitter_1st_spine",""))
+                            label=spine_key)
                     ax.set_title(protocol + ' - ' + spine_key)
                     max_y.append(max(ax.get_ylim()))
             ax.legend()

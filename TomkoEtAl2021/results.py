@@ -29,8 +29,8 @@ if __name__ == "__main__":
         figs, axes = [], []
         
         for dend in dend_keys:
-            fig, ax = plt.subplots(len(protocols), figsize=(5,
-                                                            4 * len(protocols)))
+            fig, ax = plt.subplots(1, len(protocols),
+                                   figsize=(4 * len(protocols), 5))
             figs.append(fig)
             axes.append(ax)
 
@@ -43,7 +43,7 @@ if __name__ == "__main__":
                 for j, spine_key in enumerate(spine_keys):
                     grp = f[protocol][spine_key]
                     ax.plot(grp['t'][:], grp[dend_key][:],
-                            label="stim %d spines" % (j+1))
+                            label=spine_key)
                 ax.set_ylabel('ica_dend in segment (mA/cm2)')
             ax.set_xlabel('Time (ms)')
             ax.legend()

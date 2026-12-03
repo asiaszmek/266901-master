@@ -49,7 +49,7 @@ if __name__ == "__main__":
                 grp = f[protocol][spine_key]
                 for k in random_pos[:3]:
                     x = grp['ica_spine_%s_stim_%d'%(dend_key, k)]
-                    ax.plot(grp['t'][:], x[:], label="spine %d" % k)
+                    ax.plot(grp['t'][:], x[:], label=spine_key)
 
                 ax.set_title(protocol + ' - ' + spine_key)
 
