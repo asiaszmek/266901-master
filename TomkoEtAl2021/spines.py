@@ -9,7 +9,7 @@ NECK_L, NECK_DIAM = .5, 0.25
 HEAD_L, HEAD_DIAM = 0.264, 1.0
 RA = 150
 neck_Ra = 500e6*pi*(1e-4*NECK_DIAM/2)**2/(NECK_L*1e-4)
-print(neck_Ra)
+
 CM = 1.4
 G_PAS = 9.03e-5
 E_PAS = -65.0

@@ -12,7 +12,7 @@ AtoN_ratio = 3
 
 gNMDA = gAMPA/AtoN_ratio
 
-SPINE_COUNTS = [1, 2, 3, 4, 5, 6, 7, 8]
+SPINE_COUNTS = [1, 2, 3, 5, 8]
 PROTOCOLS = {
     '1EPSP': (1, 10.0),
     '4EPSP_100Hz': (4, 10.0),

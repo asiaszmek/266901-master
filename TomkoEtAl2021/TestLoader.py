@@ -146,11 +146,14 @@ class ModelLoader(sciunit.Model,
         self.ampars = {}
         self.nmdars = {}
         self.positions = {}
-        self.gAMPA = 1e-5
+        if name == "control" or name == "ctrl":
+            self.gAMPA = 1e-5
+        else:
+            self.gAMPA = 0.75e-5
         if name == "control" or name == "ctrl":
             self.AtoN_ratio = 2.1 # at 6-8 weeks  doi: 10.1113/jphysiol.2008.160929
         else:
-            self.AtoN_ratio = 1
+            self.AtoN_ratio = 3
         
 
 

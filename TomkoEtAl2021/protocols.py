@@ -1,9 +1,11 @@
 import sys
 import random
+import matplotlib.pyplot as plt
 import argparse
 import h5py
 import numpy as np
 from neuron import h,  load_mechanisms
+from matplotlib.pyplot import cm
 
 import spines 
 gAMPA = 1e-5
@@ -11,7 +13,7 @@ AtoN_ratio = 2.1 # at 6-8 weeks  doi: 10.1113/jphysiol.2008.160929
 
 gNMDA = gAMPA/AtoN_ratio
 
-SPINE_COUNTS = [1, 2, 3, 4, 5, 6, 7, 8]
+SPINE_COUNTS = [1, 2, 3, 5, 8]
 PROTOCOLS = {
     '1EPSP': (1, 10.0),
     '4EPSP_100Hz': (4, 10.0),
@@ -86,6 +88,7 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
     ica_dend = {}
     flux_per_um = {}
     v_dend = {}
+
     for dend in cell.positions:
         x = cell.find_sec(dend)
    
@@ -123,7 +126,6 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
     h.cvode_active(1)
     h.cvode.atol(1e-6)
     h.continuerun(tstop)
-
     return t_vec, ica_soma, ica_dend, ica_spine, v_soma, v_spine, flux_per_um, fpu_spine, transmitter, v_dend
 
 
@@ -159,7 +161,7 @@ def main(branch, spine_density, stim_type, output_name):
                 grp.create_dataset('v_soma', data=np.array(v_soma))
                 print(protocol, n_syn, 'done')
 
-
+   
 if __name__ == '__main__':
     args = Parser().parse_args()
     
