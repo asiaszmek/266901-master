@@ -1,6 +1,12 @@
 import h5py
 import matplotlib.pyplot as plt
 
+idx_dict = {"1spines": 17,
+            "2spines": 72,
+            "3spines": 97,
+            "5spines": 97,
+            "8spines": 97,
+            }
 
 def make_spine_fig(f_aged_in_vivo, f_aged_in_vitro, fname, label1, label2):
     protocols = list(f_aged_in_vivo.keys())
@@ -11,7 +17,6 @@ def make_spine_fig(f_aged_in_vivo, f_aged_in_vitro, fname, label1, label2):
     for key in f_aged_in_vivo[protocols[0]][stim_spines[0]].keys():
         if key.startswith("ica_dend_"):
             dend_keys.append(key.replace("ica_dend_", ""))
-    random_pos = [17]
 
     figs, axes = [], []
 
@@ -31,11 +36,19 @@ def make_spine_fig(f_aged_in_vivo, f_aged_in_vitro, fname, label1, label2):
                 ax = axes[l][i]
                 grp_aged_in_vivo = f_aged_in_vivo[protocol][spine_key]
                 grp_aged_in_vitro = f_aged_in_vitro[protocol][spine_key]
-                for k in random_pos[:3]:
-                    x = grp_aged_in_vivo['ica_spine_%s_stim_%d'%(dend_key, k)]
-                    ax.plot(grp_aged_in_vivo['t'][:], x[:], label="%s %s" % (label1, spine_key))
-                    x = grp_aged_in_vitro['ica_spine_%s_stim_%d'%(dend_key, k)]
-                    ax.plot(grp_aged_in_vitro['t'][:], x[:], label="%s %s" % (label2, spine_key), linestyle=":") 
+
+                x = grp_aged_in_vivo['ica_spine_%s_stim_%d'%(dend_key,
+                                                             idx_dict[spine_key])]
+                l1 = len(x[:])
+                ax.plot(grp_aged_in_vivo['t'][l1//2+l1//12:-l1//8], x[l1//2+l1//12:-l1//8],
+                        label="%s %s" %
+                        (label1, spine_key))
+                x = grp_aged_in_vitro['ica_spine_%s_stim_%d'%(dend_key,
+                                                              idx_dict[spine_key])]
+                l1 = len(x[:])
+                ax.plot(grp_aged_in_vitro['t'][l1//2+l1//12:-l1//8], x[l1//2+l1//12:-l1//8],
+                        label="%s %s"
+                        % (label2, spine_key), linestyle=":") 
                 ax.set_title(protocol)
 
                 min_y.append(min(ax.get_ylim()))

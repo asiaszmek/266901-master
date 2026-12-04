@@ -30,8 +30,8 @@ if __name__ == "__main__":
            
             for j, spine_key in enumerate(spine_keys):
                 grp = f[protocol][spine_key]
-             
-                ax[i].plot(grp['t'][:], grp["v_soma"][:], label=spine_key)
+                l1 = len(grp['t'][:])
+                ax[i].plot(grp['t'][l1//2+l1//12:-l1//8], grp["v_soma"][l1//2+l1//12:-l1//8], label=spine_key)
             ax[i].set_title(protocol)
             ax[i].set_ylabel('V soma (mV)')
             ax[i].legend()
