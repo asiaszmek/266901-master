@@ -124,8 +124,8 @@ if __name__ == "__main__":
 
     fname_ctrl_in_vivo = "ctrl_Ca_ext_1.4_results_dispersed.h5"
     fname_ctrl_in_vitro = "results_dispersed.h5"
-    fname_ctrl_comp_spine = "Spine_iCa_comparison_%s_%s_old_age.png"
-    fname_ctrl_comp_dend = "Dend_iCa_comparison_%s_%s_old_age.png"
+    fname_ctrl_comp_spine = "Spine_iCa_comparison_%s_%s.png"
+    fname_ctrl_comp_dend = "Dend_iCa_comparison_%s_%s.png"
     f_ctrl_in_vivo = h5py.File(fname_ctrl_in_vivo, 'r')
     f_ctrl_in_vitro = h5py.File(fname_ctrl_in_vitro, 'r')
     make_spine_fig(f_ctrl_in_vivo, f_ctrl_in_vitro, fname_ctrl_comp_spine,
