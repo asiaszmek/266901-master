@@ -4,6 +4,13 @@ import argparse
 import h5py
 import matplotlib.pyplot as plt
 
+idx_dict = {"1spines": 17,
+            "2spines": 72,
+            "3spines": 97,
+            "5spines": 97,
+            "8spines": 97,
+            }
+
 
 def Parser():
     parser = argparse.ArgumentParser(description='Plot Vm at soma')
@@ -40,8 +47,11 @@ if __name__ == "__main__":
                 ax.set_title(protocol)
                 for j, spine_key in enumerate(spine_keys):
                     grp = f[protocol][spine_key]
-                    x = grp['ica_spine_%s_stim_%d'%(dend_key, 17)]
-                    ax.plot(grp['t'][:], x[:], label=spine_key)
+                    x = grp['ica_spine_%s_stim_%d'%(dend_key,
+                                                    idx_dict[spine_key])]
+                    l1 = len(grp['t'][:])
+                    ax.plot(grp['t'][l1//2+l1//12:-l1//8], x[l1//2+l1//12:-l1//8],
+                            label=spine_key)
                 ax.set_ylabel('Spine iCa (mA/cm2)')
             ax.set_xlabel('Time (ms)')
             ax.legend()

@@ -69,10 +69,7 @@ if __name__ == "__main__":
             dend_keys.append(key)
             
     for l, dend_key in enumerate(dend_keys):
-
         for i, protocol in enumerate(protocols):
-
-          
             for j, spine_key in enumerate(spine_keys):
                 print(protocol, spine_key)
                 grp = f[protocol][spine_key]
@@ -88,8 +85,9 @@ if __name__ == "__main__":
                                                                     spine_idx)][:].sum())
         
                 which_spine = np.argmax(spine_maxes)
-                                       
-                fpu_spine = grp['fpu_spine_%s_stim_%d' %(which_dend, which_spine)][:]
+                print(which_spine)
+                fpu_spine = grp['fpu_spine_%s_stim_%d' %(which_dend,
+                                                         which_spine)][:]
                 inj_spine = extract_flux(t, fpu_spine)
                
                 inj_site = etree.SubElement(my_root, "InjectionStim")
@@ -99,7 +97,8 @@ if __name__ == "__main__":
                 rates.text = inj_spine
                 new_dend_key = dend_key.replace("CA1_PC_Tomko[0].", "")
                 
-                root_fname = "%s%s_%s_%s_%s.xml" % (suffix, new_dend_key, protocol,
+                root_fname = "%s%s_%s_%s_%s.xml" % (suffix, new_dend_key,
+                                                    protocol,
                                                     spine_key,
                                                     fname.replace(".h5", ""))
                 with open(os.path.join("generated_xml", root_fname), "w") as f1:

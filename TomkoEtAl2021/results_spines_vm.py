@@ -4,6 +4,13 @@ import argparse
 import h5py
 import matplotlib.pyplot as plt
 
+idx_dict = {"1spines": 17,
+            "2spines": 72,
+            "3spines": 97,
+            "5spines": 97,
+            "8spines": 97,
+            }
+
 def Parser():
     parser = argparse.ArgumentParser(description='Plot Vm at 3 spines')
     parser.add_argument('input', nargs='+',
@@ -26,10 +33,6 @@ if __name__ == "__main__":
                 dend_keys.append(key.replace("ica_dend_", ""))
 
 
-        if "clustered" in FNAME:
-            random_pos = [17, 18, 19]
-        else:
-            random_pos = [70, 71, 72]
         figs, axes = [], []
 
         for dend in dend_keys:
@@ -45,8 +48,12 @@ if __name__ == "__main__":
                 ax = axes[l][i]
                 for j, spine_key in enumerate(spine_keys):
                     grp = f[protocol][spine_key]
-                    x = grp['v_spine_%s_stim_%d'%(dend_key, 17)]
-                    ax.plot(grp['t'][:], x[:], label=spine_key)
+                    
+                    x = grp['v_spine_%s_stim_%d'%(dend_key,
+                                                  idx_dict[spine_key])]
+    
+                    l1 = len(grp['t'][:])
+                    ax.plot(grp['t'][l1//2+l1//12:-l1//8], x[l1//2+l1//12:-l1//8], label=spine_key)
 
                 ax.set_title(protocol + ' - ' + spine_key)
                 ax.set_ylabel('v_spine (mV)')
