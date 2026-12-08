@@ -7,7 +7,8 @@ import matplotlib.pyplot as plt
 idx_dict = {"1spines": 17,
             "2spines": 72,
             "3spines": 97,
-            "5spines": 97,
+            "4spines": 8,
+            "5spines": 32,
             "8spines": 97,
             }
 

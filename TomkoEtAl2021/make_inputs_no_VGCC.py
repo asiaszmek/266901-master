@@ -102,9 +102,6 @@ if __name__ == "__main__":
                                                     protocol,
                                                     spine_key, fname.replace(".h5",
                                                                              ""))
-                with open(os.path.join("generated_xml", root_fname), "w") as f1:
-                   f1.write(etree.tostring(my_root,
-                                           pretty_print=True).decode("utf-8"))
                 transmitter = grp["transmitter_1st_spine_%s" % which_dend][:]*6.022*100
                 trans_text = extract_flux(t, transmitter)
                 inj_site = etree.SubElement(my_root, "InjectionStim")

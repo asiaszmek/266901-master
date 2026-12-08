@@ -16,6 +16,7 @@ SPINE_COUNTS = [1, 2, 3, 5, 8]
 PROTOCOLS = {
     '1EPSP': (1, 10.0),
     '4EPSP_100Hz': (4, 10.0),
+    
  #   '100EPSP_100Hz': (100, 10.0),
 }
 
@@ -31,6 +32,9 @@ def Parser():
     parser = argparse.ArgumentParser(description='Run spine stimulation')
     parser.add_argument('--stim_type', default="dispersed",
                         help='Specify either dispersed or clustered')
+    parser.add_argument('--no_ltype', default=False,
+                        help='If l-types will be included')
+
     parser.add_argument('--branch', default="lm_medium1",
                         help='Specify branch with spines')
     parser.add_argument('--spine_density', default=1.,
@@ -81,6 +85,13 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
 
             syns_ampar[dend] += [ampar]
             syns_nmdar[dend] += [nmdar]
+    if args.no_ltype:
+        for sec in h.allsec():
+            try:
+                sec.gbar_cal12 = 0
+                sec.gbar_cal13 = 0
+            except AttributeError:
+                continue
 
     ica_soma = h.Vector().record(cell.soma[0](0.5)._ref_ica, dt)
     v_soma = h.Vector().record(cell.soma[0](0.5)._ref_v, dt)
