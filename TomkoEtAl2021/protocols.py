@@ -8,18 +8,58 @@ from neuron import h,  load_mechanisms
 from matplotlib.pyplot import cm
 
 import spines 
-gAMPA = 1e-5
-AtoN_ratio = 2.1 # at 6-8 weeks  doi: 10.1113/jphysiol.2008.160929
-
-gNMDA = gAMPA/AtoN_ratio
 
 SPINE_COUNTS = [1, 2, 3, 5, 8]
-PROTOCOLS = {
-    '1EPSP': (1, 10.0),
-    '4EPSP_100Hz': (4, 10.0),
-    #'100EPSP_100Hz': (100, 10.0),
-}
 
+
+PROTOCOLS = {
+    "TBS_Rangamani": {
+        "ISI": 1/50,
+        "number": 5,
+        "inter_burst": 1/5,
+        "n_burst": 5,
+        "inter_train": 2000,
+        "n_train": 2,
+        "STIM_START": 500,
+    },
+    "1_train_TBS_Rangamani": {
+        "ISI": 1/50,
+        "number": 5,
+        "inter_burst": 1/5,
+        "n_burst": 5,
+        "inter_train": 2000,
+        "n_train": 1,
+        "STIM_START": 500,
+    },
+    "1_EPSP": {
+        "ISI": 1/50,
+        "number": 1,
+        "inter_burst": 1/5,
+        "n_burst": 1,
+        "inter_train": 2000,
+        "n_train": 1,
+        "STIM_START": 500,
+    },
+    "4EPSP_100Hz": {
+        "ISI": 1/100,
+        "number": 4,
+        "inter_burst": 1/5,
+        "n_burst": 1,
+        "inter_train": 2000,
+        "n_train": 1,
+        "STIM_START": 500,
+    },
+    "100EPSP_100Hz": {
+        "ISI": 1/100,
+        "number": 100,
+        "inter_burst": 1/5,
+        "n_burst": 1,
+        "inter_train": 2000,
+        "n_train": 1,
+        "STIM_START": 500,
+    },
+    
+}
 
 STIM_START = 500.0
 TAIL = 300.0
@@ -40,21 +80,44 @@ def Parser():
                         help='Specify spine density in spines/um')
     parser.add_argument('--output', default="results",
                         help='Specify, where to save results')
- 
+    parser.add_argument('--model', default="ctrl",
+                        help='What model to run: crtl, aged')
+    parser.add_argument('--bath', default=2,
+                        help='Ca2+ solution in the bath/extracellular space')
+  
     return parser
 
-def run(n_syn, number, interval, branch, spine_density, stim_type):
-    cell = spines.TomkoSpines(spine_density=spine_density, dend=[branch])
-    
-    #pre = {}
-    #release = {}
-    stims = {}
-    net_connections = {}
-    
-    syns_ampar, syns_nmdar = {}, {}
 
+def prepare_stim(stim_properties):
+    spike_times = []
+    for train in range(stim_properties["n_train"]):
+            for burst in range(stim_properties["n_burst"]):
+                for i in range(stim_properties["number"]):
+                    spike_times.append(stim_properties["STIM_START"]
+                                       +train*stim_properties["inter_train"]
+                                       +burst*stim_properties["inter_burst"]
+                                       +i*stim_properties["ISI"])
+    return spike_times
+
+
+def run(n_syn, stim_par, branch, spine_density, stim_type, model, bath):
+    if model == "aged":
+        cell = spines.TomkoOld(spine_density=spine_density, dend=[branch])
+        gAMPA = 0.75e-5
+        AtoN_ratio = 3
+        gNMDA = gAMPA/AtoN_ratio
+    else:
+        cell = spines.TomkoSpines(spine_density=spine_density, dend=[branch])
+        gAMPA = 1e-5
+        AtoN_ratio = 2.1 # at 6-8 weeks  doi: 10.1113/jphysiol.2008.160929
+        gNMDA = gAMPA/AtoN_ratio
+        
+    net_connections = {}
+    syns_ampar, syns_nmdar = {}, {}
+    stim_times = h.Vector(prepare_stim(stim_par))
+    stim = h.VecStim()
+    stim.play(stim_times)
     for dend in cell.positions.keys():
-        stims[dend] = []
         net_connections[dend] = []
         if stim_type == "dispersed":
             random.seed(1)
@@ -69,21 +132,16 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
         targets = [head_list[x] for x in random_pos]
         syns_ampar[dend] = []
         syns_nmdar[dend] = []
-
+       
+        
         for sec in targets:
             ampar = spines.add_synapse_ampa(sec, gAMPA)
-            stim, netcon = spines.add_stim(ampar, number,
-                                           interval, STIM_START, 1)
-            stims[dend].append(stim)
-            net_connections[dend].append(netcon)
-            nmdar = spines.add_synapse_nmda(sec, gNMDA)
-            stim, netcon = spines.add_stim(nmdar, number,
-                                           interval, STIM_START, 1)
-            stims[dend].append(stim)
-            net_connections[dend].append(netcon)
-
+            nmdar = spines.add_synapse_nmda(sec, gNMDA)                    
+            net_connections[dend].append(h.NetCon(stim, ampar))
+            net_connections[dend].append(h.NetCon(stim, nmdar))
             syns_ampar[dend] += [ampar]
             syns_nmdar[dend] += [nmdar]
+
     if args.no_ltype:
         for sec in h.allsec():
             try:
@@ -100,7 +158,6 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
 
     for dend in cell.positions:
         x = cell.find_sec(dend)
-   
         ica_dend[dend] = h.Vector().record(x(0.5)._ref_ica, dt)
         v_dend[dend] = h.Vector().record(x(0.5)._ref_v, dt)
         to_mech = getattr(x(0.5), "cacum")
@@ -124,9 +181,9 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
         syn_seg = cell.positions[dend][first_stim_spine][0][0]
         transmitter[dend] = h.Vector().record(syn_seg(0.5)._ref_gluti, dt)
     t_vec = h.Vector().record(h._ref_t, dt)
-
+    h.cao0_ca_ion = bath
     h.dt = 0.025
-    tstop = STIM_START + number * interval + TAIL
+    tstop = TAIL + stim_times[-1]
     h.v_init = Vrest
     h.celsius = 35
     h.finitialize(Vrest)
@@ -137,15 +194,15 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
     return t_vec, ica_soma, ica_dend, ica_spine, v_soma, v_spine, flux_per_um, fpu_spine, transmitter, v_dend
 
 
-def main(branch, spine_density, stim_type, output_name):
-    out_path = "%s_%s.h5" % (output_name, stim_type)
-    with h5py.File(out_path, 'w') as f:
-        for protocol, (number, interval) in PROTOCOLS.items():
+def main(branch, spine_density, stim_type, output_name, model, bath):
+
+    with h5py.File(output_name, 'w') as f:
+        for protocol, specification in PROTOCOLS.items():
             for n_syn in SPINE_COUNTS:
-                out = run(n_syn,
-                          number,
-                          interval, branch, spine_density, stim_type)
-                t, ica_soma, ica_dend, ica_spine, v_soma, v_spine, fpu, fpu_spine, trans, v_dend = out
+                out = run(n_syn, specification, branch, spine_density,
+                          stim_type, model, bath)
+                (t, ica_soma, ica_dend, ica_spine, v_soma,
+                 v_spine, fpu, fpu_spine, trans, v_dend) = out
                 grp = f.create_group('%s/%dspines' % (protocol, n_syn))
                 grp.create_dataset('t', data=np.array(t))
                 grp.create_dataset('ica_soma', data=np.array(ica_soma))
@@ -172,5 +229,15 @@ def main(branch, spine_density, stim_type, output_name):
    
 if __name__ == '__main__':
     args = Parser().parse_args()
-    
-    main(args.branch, args.spine_density, args.stim_type, args.output)
+    print(args)
+    output = "results"
+    if args.no_ltype:
+        output += "_no_ltype"
+    if args.model == "aged":
+        output += "_aged"
+    else:
+        output += "_ctrl"
+    output += "Ca_ext_%3.1f.h5" % args.bath 
+        
+    main(args.branch, args.spine_density, args.stim_type, output, args.model,
+         args.bath)

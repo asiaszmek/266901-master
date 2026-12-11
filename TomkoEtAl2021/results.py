@@ -43,7 +43,7 @@ if __name__ == "__main__":
                 for j, spine_key in enumerate(spine_keys):
                     grp = f[protocol][spine_key]
                     l1 = len(grp['t'])
-                    ax.plot(grp['t'][l1//2+l1//12:-l1//8], grp[dend_key][l1//2+l1//12:-l1//8],
+                    ax.plot(grp['t'][:], grp[dend_key][:],
                             label=spine_key)
                 ax.set_ylabel('ica_dend in segment (mA/cm2)')
             ax.set_xlabel('Time (ms)')

@@ -9,8 +9,15 @@ idx_dict = {"1spines": 17,
             "3spines": 97,
             "4spines": 8,
             "5spines": 32,
-            "8spines": 97,
+            "6spines": 17,
+            "7spines": 17,
+            "8spines": 63,
+            "9spines": 17,
+            "10spines": 17,
+            "15spines": 17,
+            "20spines": 17,
             }
+
 
 
 def Parser():
@@ -51,7 +58,7 @@ if __name__ == "__main__":
                     x = grp['ica_spine_%s_stim_%d'%(dend_key,
                                                     idx_dict[spine_key])]
                     l1 = len(grp['t'][:])
-                    ax.plot(grp['t'][l1//2+l1//12:-l1//8], x[l1//2+l1//12:-l1//8],
+                    ax.plot(grp['t'][:], x[:],
                             label=spine_key)
                 ax.set_ylabel('Spine iCa (mA/cm2)')
             ax.set_xlabel('Time (ms)')

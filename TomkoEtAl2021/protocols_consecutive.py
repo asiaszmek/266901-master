@@ -1,9 +1,11 @@
 import sys
 import random
+import matplotlib.pyplot as plt
 import argparse
 import h5py
 import numpy as np
 from neuron import h,  load_mechanisms
+from matplotlib.pyplot import cm
 
 import spines 
 gAMPA = 1e-5
@@ -13,10 +15,11 @@ gNMDA = gAMPA/AtoN_ratio
 
 SPINE_COUNTS = [1, 2, 3, 5, 8]
 PROTOCOLS = {
-    '1EPSP': (1, 10.0),
-    '4EPSP_100Hz': (4, 10.0),
-    '5EPSP_50Hz': (2, 20.0),
-    '5EPSP_100Hz': (4, 10.0),
+    #'1EPSP': (1, 10.0),
+    #'2EPSP_100Hz': (2, 10.0),
+    '5EPSP_5Hz': (5, 50.0),
+    '10EPSP_5Hz': (10, 50.0),
+    #'5EPSP_100Hz': (4, 10.0),
     #'100EPSP_100Hz': (100, 10.0),
 }
 
@@ -36,7 +39,7 @@ def Parser():
                         help='Specify branch with spines')
     parser.add_argument('--spine_density', default=1.,
                         help='Specify spine density in spines/um')
-    parser.add_argument('--output', default="results",
+    parser.add_argument('--output', default="results_consecutive",
                         help='Specify, where to save results')
  
     return parser
@@ -68,26 +71,27 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
         syns_ampar[dend] = []
         syns_nmdar[dend] = []
 
-        for sec in targets:
+        for i, sec in enumerate(targets):
             ampar = spines.add_synapse_ampa(sec, gAMPA)
             stim, netcon = spines.add_stim(ampar, number,
-                                           interval, STIM_START, 1)
+                                           interval, STIM_START+i*10, 1)
             stims[dend].append(stim)
             net_connections[dend].append(netcon)
             nmdar = spines.add_synapse_nmda(sec, gNMDA)
             stim, netcon = spines.add_stim(nmdar, number,
-                                           interval, STIM_START, 1)
+                                           interval, STIM_START+i*10, 1)
             stims[dend].append(stim)
             net_connections[dend].append(netcon)
 
             syns_ampar[dend] += [ampar]
             syns_nmdar[dend] += [nmdar]
-
+   
     ica_soma = h.Vector().record(cell.soma[0](0.5)._ref_ica, dt)
     v_soma = h.Vector().record(cell.soma[0](0.5)._ref_v, dt)
     ica_dend = {}
     flux_per_um = {}
     v_dend = {}
+
     for dend in cell.positions:
         x = cell.find_sec(dend)
    
@@ -115,23 +119,21 @@ def run(n_syn, number, interval, branch, spine_density, stim_type):
         transmitter[dend] = h.Vector().record(syn_seg(0.5)._ref_gluti, dt)
 
     t_vec = h.Vector().record(h._ref_t, dt)
-    h.cao0_ca_ion = 1.4
+
     h.dt = 0.025
-    tstop = STIM_START + number * interval + TAIL
+    tstop = STIM_START + number * interval+ 20 * n_syn + TAIL
     h.v_init = Vrest
     h.celsius = 35
     h.finitialize(Vrest)
     h.fcurrent()
-    h.cao0_ca_ion = 1.4
     h.cvode_active(1)
     h.cvode.atol(1e-6)
     h.continuerun(tstop)
-
     return t_vec, ica_soma, ica_dend, ica_spine, v_soma, v_spine, flux_per_um, fpu_spine, transmitter, v_dend
 
 
 def main(branch, spine_density, stim_type, output_name):
-    out_path = "ctrl_Ca_ext_1.4_%s_%s.h5" % (output_name, stim_type)
+    out_path = "%s_%s.h5" % (output_name, stim_type)
     with h5py.File(out_path, 'w') as f:
         for protocol, (number, interval) in PROTOCOLS.items():
             for n_syn in SPINE_COUNTS:
@@ -162,7 +164,7 @@ def main(branch, spine_density, stim_type, output_name):
                 grp.create_dataset('v_soma', data=np.array(v_soma))
                 print(protocol, n_syn, 'done')
 
-
+   
 if __name__ == '__main__':
     args = Parser().parse_args()
     
